@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Jean Piero Barboza 👋
 
-<!--
-**jeanpiero21/jeanpiero21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería Mecatrónica en UTEC. Me interesan el software,
+la IA y el control, y me gusta llevar los modelos y la simulación a sistemas reales.
 
-Here are some ideas to get you started:
+## Proyectos y experiencia
+- **Control fuzzy a partir de LQR:** diseño en simulación e implementación en un ESP32.
+- **Free Wheels:** control sin manos de una silla de ruedas con un IMU en el pecho.
+- **Ocupación de estacionamientos:** visión por computador con el dataset PKLot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Herramientas y áreas
+- **IA y visión:** machine learning, procesamiento de imágenes
+- **Control y embebidos:** modelado, simulación, ESP32
+- **Diseño:** PCB, CAD, impresión 3D
+
+## Contacto
+[LinkedIn](TU_ENLACE) · [Correo](mailto:TU_CORREO)
